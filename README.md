@@ -19,8 +19,8 @@ Untangle any long English sentence with MBA · Minus Before Add, Turtle Bay's ow
 <td width="50%" valign="top"><a href="https://sentence.turtlebayedu.com"><img src="assets/english-long-sentence-agent.jpg" alt="英语长难句分析智能体"></a>
 
 **Long Sentence Analyzer · 英语长难句分析智能体**<br>
-Paste English or upload a photo: big words shrink to A2 words, the sentence is cut at every modifier, rebuilt piece by piece, then translated into natural Chinese.<br>
-大词换小、见信号就断开、找到骨架、一块块加回，最后给出地道中文意译。
+Follow 12 steps from punctuation and C1+ vocabulary to a sentence skeleton, Chinese translation and independent practice.<br>
+在句中替换 C1 及以上难词，逐块拆解、看译文，再用原句自己练。
 
 [**Open analyzer**](https://sentence.turtlebayedu.com) · [Download skill](https://github.com/shelfom/english-long-sentence-agent/releases/latest/download/mba-long-sentences.zip) · [Skill](https://github.com/shelfom/english-long-sentence-agent) · [Website source](https://github.com/shelfom/english-long-sentence-site)
 </td>

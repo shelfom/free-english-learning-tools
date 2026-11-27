@@ -2,13 +2,13 @@
 
 # Free English Learning Tools · 免费英语学习网站
 
-**11 free websites for IELTS, Cambridge KET, PET and FCE, and academic vocabulary.** No sign-up, nothing to install, works on phones, and every line of code is open source. Plus **英语长难句分析智能体**, a free AI skill that untangles any long English sentence.
+**12 free websites for IELTS, Cambridge KET, PET and FCE, and academic vocabulary.** No sign-up, nothing to install, works on phones, and every line of code is open source. Includes the **MBA Long Sentence Analyzer**, also available as an installable skill.
 
-**11 个免费英语学习网站：雅思听说读写、剑桥 KET / PET / FCE 词卡、学术词汇表。无需注册，手机即开即用，全部开源。另有英语长难句分析智能体，免费 AI 技能，拆解任何英文长难句。**
+**12 个免费英语学习网站：雅思听说读写、剑桥 KET / PET / FCE 词卡、学术词汇表。无需注册，手机即开即用，全部开源。包含 MBA 英语长难句在线分析器，也可下载 AI 技能。**
 
 ### 👉 Browse them all on one page: **https://shelfom.github.io/free-english-learning-tools/**
 
-Every site has two doors: **Open** goes to the main site (fastest in mainland China); **Global mirror** is the same site on GitHub Pages (fast everywhere else).
+Where available, sites have two doors: **Open** goes to the main site (fastest in mainland China); **Global mirror** is the same site on GitHub Pages (fast everywhere else).
 
 ## Reading · 阅读
 
@@ -16,13 +16,13 @@ Untangle any long English sentence with MBA · Minus Before Add, Turtle Bay's ow
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/shelfom/english-long-sentence-agent"><img src="assets/english-long-sentence-agent.jpg" alt="英语长难句分析智能体"></a>
+<td width="50%" valign="top"><a href="https://sentence.turtlebayedu.com"><img src="assets/english-long-sentence-agent.jpg" alt="英语长难句分析智能体"></a>
 
 **Long Sentence Analyzer · 英语长难句分析智能体**<br>
-An AI skill: big words shrink to A2 words, the sentence is cut at every modifier, rebuilt piece by piece, then translated into natural Chinese.<br>
+Paste English or upload a photo: big words shrink to A2 words, the sentence is cut at every modifier, rebuilt piece by piece, then translated into natural Chinese.<br>
 大词换小、见信号就断开、找到骨架、一块块加回，最后给出地道中文意译。
 
-[**Open**](https://github.com/shelfom/english-long-sentence-agent) · [Download skill](https://github.com/shelfom/english-long-sentence-agent/releases/latest/download/mba-long-sentences.zip) · [Source](https://github.com/shelfom/english-long-sentence-agent)
+[**Open analyzer**](https://sentence.turtlebayedu.com) · [Download skill](https://github.com/shelfom/english-long-sentence-agent/releases/latest/download/mba-long-sentences.zip) · [Skill](https://github.com/shelfom/english-long-sentence-agent) · [Website source](https://github.com/shelfom/english-long-sentence-site)
 </td>
 <td width="50%"></td>
 </tr>

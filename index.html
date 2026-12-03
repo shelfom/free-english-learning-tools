@@ -425,16 +425,24 @@
   h3.subhead .zh-name { font-size: clamp(34px, 4.6vw, 52px); line-height: 1.1; font-weight: 900; color: var(--ink); letter-spacing: .02em; }
   h3.subhead .en-name { font-size: 17px; font-weight: 700; color: var(--muted); margin-top: 4px; white-space: normal; }
   .body h3 { margin: 0 0 12px; }
-  .body h3 .zh-name, .strip-head h3 .zh-name { font-size: clamp(30px, 3.2vw, 40px); line-height: 1.12; font-weight: 900; color: var(--indigo); letter-spacing: .02em; }
-  .body h3 .en-name, .strip-head h3 .en-name { font-size: 16px; font-weight: 600; color: var(--muted); margin-top: 4px; white-space: normal; }
+  .body h3 .zh-name { font-size: clamp(30px, 3.2vw, 40px); line-height: 1.12; font-weight: 900; color: var(--indigo); letter-spacing: .02em; }
+  .body h3 .en-name { font-size: 16px; font-weight: 600; color: var(--muted); margin-top: 4px; white-space: normal; }
   nav.jump a { font-size: 16px; }
-  .howto { background: var(--mist); margin-top: 72px; padding: 8px 0 64px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .howto .group-head { padding-top: 56px; }
-  .strip-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 36px 0 14px; }
-  .strip-head h3 { margin: 0; }
-  .strip { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(180px, 1fr); gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
-  .strip a { scroll-snap-align: start; display: block; }
-  .strip img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; border-radius: 10px; border: 1px solid var(--line); }
+  .feature { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+  .howto-panel { background: var(--mist); border: 1px solid var(--line); border-radius: 16px; padding: 22px 22px 24px; }
+  .howto-head { display: flex; align-items: baseline; gap: 14px; margin: 0 0 16px; }
+  .howto-head b { font-size: clamp(30px, 3.2vw, 40px); line-height: 1; font-weight: 900; color: var(--indigo); letter-spacing: .04em; }
+  .howto-head span { font-size: 17px; font-weight: 700; color: var(--ink); }
+  .howto-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .howto-grid > a { display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); transition: transform .15s ease, box-shadow .15s ease; }
+  .howto-grid > a:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(20, 30, 120, .18); }
+  .howto-grid img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
+  .howto-go { aspect-ratio: 3 / 4; background: var(--indigo); color: var(--cyan); text-decoration: none; display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; padding: 10px; }
+  .howto-go b { font-size: clamp(22px, 2.4vw, 32px); font-weight: 900; letter-spacing: .06em; }
+  .howto-go span { font-size: 13px; font-weight: 700; color: var(--paper); }
+  @media (max-width: 860px) { .feature { grid-template-columns: 1fr; gap: 16px; } .howto-panel { padding: 16px; } }
+  .howto-head b, .howto-go b { white-space: nowrap; }
+  @media (max-width: 560px) { .howto-head { flex-wrap: wrap; gap: 6px 12px; } .howto-head b { font-size: 30px; } .howto-head span { font-size: 15px; } .howto-grid { gap: 10px; } .howto-go b { font-size: 20px; letter-spacing: .02em; } .howto-go span { font-size: 11px; } }
   .teachers { margin: 88px 0 0; background: var(--indigo); color: var(--paper); }
   .teachers .wrap { display: grid; grid-template-columns: minmax(0, 760px); gap: 48px; padding-top: 64px; padding-bottom: 64px; }
   .teachers h2 { font-size: clamp(34px, 5vw, 60px); line-height: 1; letter-spacing: -.035em; margin: 0 0 18px; color: var(--cyan); font-weight: 900; }
@@ -512,7 +520,6 @@
     .stat { padding-bottom: 14px; }
     .body { padding: 18px 18px 20px; }
     .src { margin-left: 0; }
-    .strip { grid-auto-columns: 62%; }
   }
 </style>
 </head>
@@ -536,7 +543,7 @@
     <div class="wrap">
       <div><b>Open</b>Main site, fastest in mainland China <span lang="zh-CN">中国大陆访问更快</span></div>
       <div><b>Global mirror</b>Same site on GitHub Pages, fast everywhere else</div>
-      <nav class="jump" aria-label="Sections"><a href="#listening">雅思听力</a><a href="#reading">雅思阅读</a><a href="#writing">雅思写作</a><a href="#speaking">雅思口语</a><a href="#vocabulary">词汇练习</a><a href="#how-it-works">图解</a><a href="#teachers">For teachers</a></nav>
+      <nav class="jump" aria-label="Sections"><a href="#listening">雅思听力</a><a href="#reading">雅思阅读</a><a href="#writing">雅思写作</a><a href="#speaking">雅思口语</a><a href="#vocabulary">词汇练习</a><a href="#teachers">For teachers</a></nav>
     </div>
   </div>
 
@@ -547,7 +554,8 @@
         <p>Hear the same idea said in different words, the way the test says it.</p>
       </header>
       <div class="grid">
-      <article class="card">
+      <div class="feature">
+        <article class="card">
         <a class="shot" href="https://tools.turtlebayedu.com/ielts-listening-paraphrase/" aria-label="Open IELTS Listening Paraphrase">
           <img src="assets/ielts-listening-paraphrase.jpg" width="960" height="600" loading="lazy" alt="Screenshot of IELTS Listening Paraphrase">
         </a>
@@ -563,6 +571,11 @@
           </div>
         </div>
       </article>
+        <aside class="howto-panel" aria-label="雅思听力同义替换 图解">
+          <p class="howto-head"><b lang="zh-CN">图解</b><span lang="zh-CN">五张卡片，看懂雅思听力同义替换</span></p>
+          <div class="howto-grid" lang="zh-CN"><a href="assets/cards/ielts-listening-paraphrase/01.jpg"><img src="assets/cards/ielts-listening-paraphrase/thumb-01.jpg" width="540" height="720" loading="lazy" alt="雅思听力同义替换 图解 1/5"></a><a href="assets/cards/ielts-listening-paraphrase/02.jpg"><img src="assets/cards/ielts-listening-paraphrase/thumb-02.jpg" width="540" height="720" loading="lazy" alt="雅思听力同义替换 图解 2/5"></a><a href="assets/cards/ielts-listening-paraphrase/03.jpg"><img src="assets/cards/ielts-listening-paraphrase/thumb-03.jpg" width="540" height="720" loading="lazy" alt="雅思听力同义替换 图解 3/5"></a><a href="assets/cards/ielts-listening-paraphrase/04.jpg"><img src="assets/cards/ielts-listening-paraphrase/thumb-04.jpg" width="540" height="720" loading="lazy" alt="雅思听力同义替换 图解 4/5"></a><a href="assets/cards/ielts-listening-paraphrase/05.jpg"><img src="assets/cards/ielts-listening-paraphrase/thumb-05.jpg" width="540" height="720" loading="lazy" alt="雅思听力同义替换 图解 5/5"></a><a class="howto-go" href="https://tools.turtlebayedu.com/ielts-listening-paraphrase/"><b lang="zh-CN">打开网站</b><span>Open the website →</span></a></div>
+        </aside>
+      </div>
       </div>
     </section>
     <section class="group" id="reading">
@@ -571,7 +584,8 @@
         <p>Spot paraphrases in real passages and untangle long sentences with MBA · Minus Before Add.</p>
       </header>
       <div class="grid">
-      <article class="card">
+      <div class="feature">
+        <article class="card">
         <a class="shot" href="https://tools.turtlebayedu.com/ielts-reading-paraphrase/" aria-label="Open IELTS Reading Paraphrase">
           <img src="assets/ielts-reading-paraphrase.jpg" width="960" height="600" loading="lazy" alt="Screenshot of IELTS Reading Paraphrase">
         </a>
@@ -587,6 +601,11 @@
           </div>
         </div>
       </article>
+        <aside class="howto-panel" aria-label="雅思阅读同义替换 图解">
+          <p class="howto-head"><b lang="zh-CN">图解</b><span lang="zh-CN">五张卡片，看懂雅思阅读同义替换</span></p>
+          <div class="howto-grid" lang="zh-CN"><a href="assets/cards/ielts-reading-paraphrase/01.jpg"><img src="assets/cards/ielts-reading-paraphrase/thumb-01.jpg" width="540" height="720" loading="lazy" alt="雅思阅读同义替换 图解 1/5"></a><a href="assets/cards/ielts-reading-paraphrase/02.jpg"><img src="assets/cards/ielts-reading-paraphrase/thumb-02.jpg" width="540" height="720" loading="lazy" alt="雅思阅读同义替换 图解 2/5"></a><a href="assets/cards/ielts-reading-paraphrase/03.jpg"><img src="assets/cards/ielts-reading-paraphrase/thumb-03.jpg" width="540" height="720" loading="lazy" alt="雅思阅读同义替换 图解 3/5"></a><a href="assets/cards/ielts-reading-paraphrase/04.jpg"><img src="assets/cards/ielts-reading-paraphrase/thumb-04.jpg" width="540" height="720" loading="lazy" alt="雅思阅读同义替换 图解 4/5"></a><a href="assets/cards/ielts-reading-paraphrase/05.jpg"><img src="assets/cards/ielts-reading-paraphrase/thumb-05.jpg" width="540" height="720" loading="lazy" alt="雅思阅读同义替换 图解 5/5"></a><a class="howto-go" href="https://tools.turtlebayedu.com/ielts-reading-paraphrase/"><b lang="zh-CN">打开网站</b><span>Open the website →</span></a></div>
+        </aside>
+      </div>
       <article class="card">
         <a class="shot" href="https://sentence.turtlebayedu.com" aria-label="Open 英语长难句分析智能体">
           <img src="assets/english-long-sentence-agent.jpg" width="960" height="600" loading="lazy" alt="英语长难句分析智能体: the sentence skeleton in large type, with its Chinese translation">
@@ -612,7 +631,8 @@
         <p>Repair, polish and rebuild sentences, then write whole essays.</p>
       </header>
       <div class="grid">
-      <article class="card">
+      <div class="feature">
+        <article class="card">
         <a class="shot" href="https://tools.turtlebayedu.com/ielts-sentence-repair/" aria-label="Open IELTS Sentence Repair">
           <img src="assets/ielts-sentence-repair.jpg" width="960" height="600" loading="lazy" alt="Screenshot of IELTS Sentence Repair">
         </a>
@@ -628,7 +648,13 @@
           </div>
         </div>
       </article>
-      <article class="card">
+        <aside class="howto-panel" aria-label="雅思句子改错 图解">
+          <p class="howto-head"><b lang="zh-CN">图解</b><span lang="zh-CN">五张卡片，看懂雅思句子改错</span></p>
+          <div class="howto-grid" lang="zh-CN"><a href="assets/cards/ielts-sentence-repair/01.jpg"><img src="assets/cards/ielts-sentence-repair/thumb-01.jpg" width="540" height="720" loading="lazy" alt="雅思句子改错 图解 1/5"></a><a href="assets/cards/ielts-sentence-repair/02.jpg"><img src="assets/cards/ielts-sentence-repair/thumb-02.jpg" width="540" height="720" loading="lazy" alt="雅思句子改错 图解 2/5"></a><a href="assets/cards/ielts-sentence-repair/03.jpg"><img src="assets/cards/ielts-sentence-repair/thumb-03.jpg" width="540" height="720" loading="lazy" alt="雅思句子改错 图解 3/5"></a><a href="assets/cards/ielts-sentence-repair/04.jpg"><img src="assets/cards/ielts-sentence-repair/thumb-04.jpg" width="540" height="720" loading="lazy" alt="雅思句子改错 图解 4/5"></a><a href="assets/cards/ielts-sentence-repair/05.jpg"><img src="assets/cards/ielts-sentence-repair/thumb-05.jpg" width="540" height="720" loading="lazy" alt="雅思句子改错 图解 5/5"></a><a class="howto-go" href="https://tools.turtlebayedu.com/ielts-sentence-repair/"><b lang="zh-CN">打开网站</b><span>Open the website →</span></a></div>
+        </aside>
+      </div>
+      <div class="feature">
+        <article class="card">
         <a class="shot" href="https://tools.turtlebayedu.com/ielts-writing-band-6-to-8/" aria-label="Open IELTS Writing · Band 6 to Band 8">
           <img src="assets/ielts-writing-band-6-to-8.jpg" width="960" height="600" loading="lazy" alt="Screenshot of IELTS Writing · Band 6 to Band 8">
         </a>
@@ -644,6 +670,11 @@
           </div>
         </div>
       </article>
+        <aside class="howto-panel" aria-label="雅思句子美化 图解">
+          <p class="howto-head"><b lang="zh-CN">图解</b><span lang="zh-CN">五张卡片，看懂雅思句子美化</span></p>
+          <div class="howto-grid" lang="zh-CN"><a href="assets/cards/ielts-writing-band-6-to-8/01.jpg"><img src="assets/cards/ielts-writing-band-6-to-8/thumb-01.jpg" width="540" height="720" loading="lazy" alt="雅思句子美化 图解 1/5"></a><a href="assets/cards/ielts-writing-band-6-to-8/02.jpg"><img src="assets/cards/ielts-writing-band-6-to-8/thumb-02.jpg" width="540" height="720" loading="lazy" alt="雅思句子美化 图解 2/5"></a><a href="assets/cards/ielts-writing-band-6-to-8/03.jpg"><img src="assets/cards/ielts-writing-band-6-to-8/thumb-03.jpg" width="540" height="720" loading="lazy" alt="雅思句子美化 图解 3/5"></a><a href="assets/cards/ielts-writing-band-6-to-8/04.jpg"><img src="assets/cards/ielts-writing-band-6-to-8/thumb-04.jpg" width="540" height="720" loading="lazy" alt="雅思句子美化 图解 4/5"></a><a href="assets/cards/ielts-writing-band-6-to-8/05.jpg"><img src="assets/cards/ielts-writing-band-6-to-8/thumb-05.jpg" width="540" height="720" loading="lazy" alt="雅思句子美化 图解 5/5"></a><a class="howto-go" href="https://tools.turtlebayedu.com/ielts-writing-band-6-to-8/"><b lang="zh-CN">打开网站</b><span>Open the website →</span></a></div>
+        </aside>
+      </div>
       <article class="card">
         <a class="shot" href="https://tools.turtlebayedu.com/ielts-writing-translation/" aria-label="Open IELTS Writing Translation · Write It Back">
           <img src="assets/ielts-writing-translation.jpg" width="960" height="600" loading="lazy" alt="Screenshot of IELTS Writing Translation · Write It Back">
@@ -780,34 +811,6 @@
     </section>
   </main>
 
-  <section class="howto" id="how-it-works">
-    <div class="wrap">
-      <header class="group-head">
-        <h2><span class="zh-name" lang="zh-CN">图解</span><span class="en-name">How they work</span></h2>
-        <p>Why each IELTS drill exists and how to use it, five cards per site. Written in Chinese for our students.</p>
-      </header>
-        <div class="strip-head">
-          <h3><span class="zh-name" lang="zh-CN">雅思听力同义替换</span><span class="en-name">IELTS Listening Paraphrase</span></h3>
-          <a class="btn ghost" href="https://tools.turtlebayedu.com/ielts-listening-paraphrase/">Open</a>
-        </div>
-        <div class="strip" lang="zh-CN"><a href="assets/cards/ielts-listening-paraphrase/01.jpg"><img src="assets/cards/ielts-listening-paraphrase/thumb-01.jpg" width="540" height="720" loading="lazy" alt="雅思听力同义替换 图解 1/5"></a><a href="assets/cards/ielts-listening-paraphrase/02.jpg"><img src="assets/cards/ielts-listening-paraphrase/thumb-02.jpg" width="540" height="720" loading="lazy" alt="雅思听力同义替换 图解 2/5"></a><a href="assets/cards/ielts-listening-paraphrase/03.jpg"><img src="assets/cards/ielts-listening-paraphrase/thumb-03.jpg" width="540" height="720" loading="lazy" alt="雅思听力同义替换 图解 3/5"></a><a href="assets/cards/ielts-listening-paraphrase/04.jpg"><img src="assets/cards/ielts-listening-paraphrase/thumb-04.jpg" width="540" height="720" loading="lazy" alt="雅思听力同义替换 图解 4/5"></a><a href="assets/cards/ielts-listening-paraphrase/05.jpg"><img src="assets/cards/ielts-listening-paraphrase/thumb-05.jpg" width="540" height="720" loading="lazy" alt="雅思听力同义替换 图解 5/5"></a></div>
-        <div class="strip-head">
-          <h3><span class="zh-name" lang="zh-CN">雅思阅读同义替换</span><span class="en-name">IELTS Reading Paraphrase</span></h3>
-          <a class="btn ghost" href="https://tools.turtlebayedu.com/ielts-reading-paraphrase/">Open</a>
-        </div>
-        <div class="strip" lang="zh-CN"><a href="assets/cards/ielts-reading-paraphrase/01.jpg"><img src="assets/cards/ielts-reading-paraphrase/thumb-01.jpg" width="540" height="720" loading="lazy" alt="雅思阅读同义替换 图解 1/5"></a><a href="assets/cards/ielts-reading-paraphrase/02.jpg"><img src="assets/cards/ielts-reading-paraphrase/thumb-02.jpg" width="540" height="720" loading="lazy" alt="雅思阅读同义替换 图解 2/5"></a><a href="assets/cards/ielts-reading-paraphrase/03.jpg"><img src="assets/cards/ielts-reading-paraphrase/thumb-03.jpg" width="540" height="720" loading="lazy" alt="雅思阅读同义替换 图解 3/5"></a><a href="assets/cards/ielts-reading-paraphrase/04.jpg"><img src="assets/cards/ielts-reading-paraphrase/thumb-04.jpg" width="540" height="720" loading="lazy" alt="雅思阅读同义替换 图解 4/5"></a><a href="assets/cards/ielts-reading-paraphrase/05.jpg"><img src="assets/cards/ielts-reading-paraphrase/thumb-05.jpg" width="540" height="720" loading="lazy" alt="雅思阅读同义替换 图解 5/5"></a></div>
-        <div class="strip-head">
-          <h3><span class="zh-name" lang="zh-CN">雅思句子改错</span><span class="en-name">IELTS Sentence Repair</span></h3>
-          <a class="btn ghost" href="https://tools.turtlebayedu.com/ielts-sentence-repair/">Open</a>
-        </div>
-        <div class="strip" lang="zh-CN"><a href="assets/cards/ielts-sentence-repair/01.jpg"><img src="assets/cards/ielts-sentence-repair/thumb-01.jpg" width="540" height="720" loading="lazy" alt="雅思句子改错 图解 1/5"></a><a href="assets/cards/ielts-sentence-repair/02.jpg"><img src="assets/cards/ielts-sentence-repair/thumb-02.jpg" width="540" height="720" loading="lazy" alt="雅思句子改错 图解 2/5"></a><a href="assets/cards/ielts-sentence-repair/03.jpg"><img src="assets/cards/ielts-sentence-repair/thumb-03.jpg" width="540" height="720" loading="lazy" alt="雅思句子改错 图解 3/5"></a><a href="assets/cards/ielts-sentence-repair/04.jpg"><img src="assets/cards/ielts-sentence-repair/thumb-04.jpg" width="540" height="720" loading="lazy" alt="雅思句子改错 图解 4/5"></a><a href="assets/cards/ielts-sentence-repair/05.jpg"><img src="assets/cards/ielts-sentence-repair/thumb-05.jpg" width="540" height="720" loading="lazy" alt="雅思句子改错 图解 5/5"></a></div>
-        <div class="strip-head">
-          <h3><span class="zh-name" lang="zh-CN">雅思句子美化</span><span class="en-name">IELTS Writing · Band 6 to Band 8</span></h3>
-          <a class="btn ghost" href="https://tools.turtlebayedu.com/ielts-writing-band-6-to-8/">Open</a>
-        </div>
-        <div class="strip" lang="zh-CN"><a href="assets/cards/ielts-writing-band-6-to-8/01.jpg"><img src="assets/cards/ielts-writing-band-6-to-8/thumb-01.jpg" width="540" height="720" loading="lazy" alt="雅思句子美化 图解 1/5"></a><a href="assets/cards/ielts-writing-band-6-to-8/02.jpg"><img src="assets/cards/ielts-writing-band-6-to-8/thumb-02.jpg" width="540" height="720" loading="lazy" alt="雅思句子美化 图解 2/5"></a><a href="assets/cards/ielts-writing-band-6-to-8/03.jpg"><img src="assets/cards/ielts-writing-band-6-to-8/thumb-03.jpg" width="540" height="720" loading="lazy" alt="雅思句子美化 图解 3/5"></a><a href="assets/cards/ielts-writing-band-6-to-8/04.jpg"><img src="assets/cards/ielts-writing-band-6-to-8/thumb-04.jpg" width="540" height="720" loading="lazy" alt="雅思句子美化 图解 4/5"></a><a href="assets/cards/ielts-writing-band-6-to-8/05.jpg"><img src="assets/cards/ielts-writing-band-6-to-8/thumb-05.jpg" width="540" height="720" loading="lazy" alt="雅思句子美化 图解 5/5"></a></div>
-    </div>
-  </section>
 
   <section class="teachers" id="teachers">
     <div class="wrap">

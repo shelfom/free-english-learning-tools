@@ -128,7 +128,7 @@ Picture flashcards for every word on the KET, PET and FCE lists.
 <tr>
 <td width="50%" valign="top"><a href="https://tools.turtlebayedu.com/cambridge-fce-flashcards/"><img src="assets/cambridge-fce-flashcards.jpg" alt="Cambridge FCE Flashcards"></a>
 
-**Cambridge FCE Flashcards** · 剑桥 FCE 词卡<br>The B2 First words beyond KET and PET, unit by unit, with pictures and a British voice.<br>B2 First 中超出 KET、PET 的单词，按单元学习，图文配英式发音。
+**Cambridge FCE Flashcards** · 剑桥 FCE 词卡<br>Every B2 word in Cambridge's English Vocabulary Profile that KET and PET don't cover, A to Z, with pictures and a British voice.<br>剑桥《英语词汇概览》B2 级里 KET、PET 没教过的全部单词，A–Z 学习，图文配英式发音。
 
 [**Open**](https://tools.turtlebayedu.com/cambridge-fce-flashcards/) · [Global mirror](https://shelfom.github.io/cambridge-fce-flashcards/) · [Source](https://github.com/shelfom/cambridge-fce-flashcards)
 </td>

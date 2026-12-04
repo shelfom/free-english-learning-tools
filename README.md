@@ -2,9 +2,9 @@
 
 # Free English Learning Tools · 免费英语学习网站
 
-**12 free websites for IELTS, Cambridge KET, PET and FCE, and academic vocabulary.** No sign-up, nothing to install, works on phones, and every line of code is open source. Includes the **MBA Long Sentence Analyzer**, also available as an installable skill.
+**13 free websites for IELTS, TOEFL vocabulary, Cambridge KET, PET and FCE, and academic vocabulary.** No sign-up, nothing to install, works on phones, and every line of code is open source. Includes the **MBA Long Sentence Analyzer**, also available as an installable skill.
 
-**12 个免费英语学习网站，分五类：雅思听力、雅思阅读、雅思写作、雅思口语、词汇练习（学术词汇表、剑桥 KET / PET / FCE 闪卡）。无需注册，手机即开即用，全部开源。包含 MBA 英语长难句在线分析器，也可下载 AI 技能。**
+**13 个免费英语学习网站，分六类：雅思听力、雅思阅读、雅思写作、雅思口语、托福词汇、词汇练习（学术词汇表、剑桥 KET / PET / FCE 闪卡）。无需注册，手机即开即用，全部开源。包含 MBA 英语长难句在线分析器，也可下载 AI 技能。**
 
 ### 👉 Browse them all on one page: **https://shelfom.github.io/free-english-learning-tools/**
 
@@ -122,6 +122,23 @@ Full speaking mock tests, three parts, timed like the real exam.
 **IELTS Speaking Mock Test**<br>A full Part 1–3 speaking test with a British AI examiner and a four-criterion band report.<br>英国口音 AI 考官，完整 Part 1–3 模考，四项评分加中文诊断。
 
 [**Open**](https://speaking.turtlebayedu.com/) · [Source](https://github.com/shelfom/ielts-speaking-mock)
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+## 托福词汇 · TOEFL Vocabulary
+
+The words the TOEFL is built on, in two books: Core for a first pass, Expanded for a high score.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://tools.turtlebayedu.com/TOEFL-vocab-flashcards/"><img src="assets/toefl-vocab-flashcards.jpg" alt="TOEFL Vocabulary Flashcards"></a>
+
+### 托福官方词汇表
+**TOEFL Vocabulary Flashcards**<br>All 1,915 headwords of the TOEFL Core and Expanded lists, stage by stage, with plain-English meanings, examples and an American voice.<br>核心词汇表 809 词加扩展词汇表 1,106 词，共 1,915 个主词，分 24 个 Stage，英文释义、中文释义、例句、翻译和美式发音齐全。
+
+[**Open**](https://tools.turtlebayedu.com/TOEFL-vocab-flashcards/) · [Global mirror](https://shelfom.github.io/toefl-vocab-flashcards/) · [Source](https://github.com/shelfom/toefl-vocab-flashcards)
 </td>
 <td width="50%"></td>
 </tr>
